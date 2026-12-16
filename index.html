@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Amruta ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="stars"></canvas>
+
+  <main class="container">
+
+    <!-- INTRO -->
+    <section class="intro" id="intro">
+      <div class="intro-content">
+        <div class="small-text">A little surprise for you</div>
+        <h1>Hey Amruta! 💗</h1>
+        <p>Someone has a little surprise waiting for you...</p>
+        <button id="startBtn">Let's Begin ✨</button>
+      </div>
+    </section>
+
+    <!-- LETTER -->
+    <section class="letter hidden" id="letter">
+      <div class="letter-card">
+        <div class="heart-icon">♡</div>
+        <h2>A Special Day!</h2>
+
+        <p>
+          Some days are special, and some people make those days
+          even more special. Today is one of those days! 🌷
+        </p>
+
+        <p>Ready for a tiny challenge?</p>
+
+        <button id="playBtn">Let's Play 🎯</button>
+      </div>
+    </section>
+
+    <!-- GAME -->
+    <section class="game-section hidden" id="gameSection">
+
+      <h2>One Little Challenge 💗</h2>
+
+      <p class="game-subtitle">
+        Pull the arrow backwards and release it towards the heart!
+      </p>
+
+      <div class="game-area" id="gameArea">
+
+        <!-- TREE -->
+        <div class="tree-trunk"></div>
+        <div class="tree-branch"></div>
+
+        <div class="leaf leaf1">🍃</div>
+        <div class="leaf leaf2">🌿</div>
+        <div class="leaf leaf3">🍃</div>
+
+        <!-- HEART -->
+        <div class="target-heart" id="targetHeart">
+          💗
+        </div>
+
+        <!-- FIXED BOW -->
+        <div class="bow" id="bow">
+          <svg viewBox="0 0 100 160" width="90" height="150">
+            <path d="M50 5 Q-25 80 50 155"
+              fill="none"
+              stroke="#9a543f"
+              stroke-width="6"
+              stroke-linecap="round"/>
+
+            <path d="M50 5 Q125 80 50 155"
+              fill="none"
+              stroke="#b97955"
+              stroke-width="6"
+              stroke-linecap="round"/>
+
+            <path d="M50 5 L50 155"
+              fill="none"
+              stroke="#f3c4d6"
+              stroke-width="1.5"/>
+          </svg>
+        </div>
+
+        <!-- DRAGGABLE ARROW -->
+        <div class="arrow" id="arrow">
+          ➶
+        </div>
+
+        <!-- INSTRUCTION -->
+        <div class="aim-instruction" id="aimInstruction">
+          👆 Drag the arrow backwards and release!
+        </div>
+
+        <!-- HIT MESSAGE -->
+        <div class="hit-text" id="hitText">
+          Perfect Shot! 💖
+        </div>
+
+        <!-- PHOTO REVEAL -->
+        <div class="photo-reveal" id="photoReveal">
+
+          <h2>Surprise! 🎀</h2>
+
+          <img
+            src="Images/WhatsApp Image 2026-12-16 at 9.55.27 PM.jpeg"
+            alt="Amruta">
+
+          <p>Wishing you a beautiful birthday! 🌸</p>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
